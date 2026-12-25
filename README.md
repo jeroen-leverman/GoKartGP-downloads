@@ -1,6 +1,6 @@
 # GoKartGP Android downloads
 
-[**Download the latest APK — 1.2.0-preview.6 (192.22 MiB)**](https://github.com/jeroen-leverman/GoKartGP-downloads/releases/download/v1.2.0-preview.6/GoKartGP-Preview-1.2.0-preview.6.apk)
+[**Download the latest APK — 1.2.0-preview.7 (192.24 MiB)**](https://github.com/jeroen-leverman/GoKartGP-downloads/releases/download/v1.2.0-preview.7/GoKartGP-Preview-1.2.0-preview.7.apk)
 
 No GitHub login is required. [All previews and checksums](https://github.com/jeroen-leverman/GoKartGP-downloads/releases).
 
@@ -12,10 +12,10 @@ No GitHub login is required. [All previews and checksums](https://github.com/jer
 
 This is a debug-signed test build. APK files do not install on iPhones. Physical-phone performance and multiplayer reliability still need device testing.
 
-SHA-256 for `GoKartGP-Preview-1.2.0-preview.6.apk`:
+SHA-256 for `GoKartGP-Preview-1.2.0-preview.7.apk`:
 
 ```text
-79f040da55b9c46d045bdbcc3b15ca1e760b05a441865d8e1c5f658d96d1978f
+ba69767d4cb0f091ffcf8ab754c145c34239f48324b782301cdb5a147f175151
 ```
 
 ## Privacy and hosting
