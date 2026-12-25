@@ -1,10 +1,8 @@
 # GoKartGP Android downloads
 
-[Download the Android preview APK](https://github.com/jeroen-leverman/GoKartGP-downloads/releases/download/v1.2.0-preview.1/GoKartGP-Preview.apk)
+**The APK is not published yet.** Its upload is awaiting confirmation. Once published, the APK and checksum will appear under [Releases](https://github.com/jeroen-leverman/GoKartGP-downloads/releases).
 
-[Release notes and checksum](https://github.com/jeroen-leverman/GoKartGP-downloads/releases/tag/v1.2.0-preview.1)
-
-Downloads are public and do not require a GitHub account. This repository contains download instructions only. The game's development repository and history remain private. GitHub's automatically generated source archives for this repository contain only these public instructions.
+Published release downloads will be public and will not require a GitHub account. This repository contains download instructions only. The game's development repository and history remain private. GitHub's automatically generated source archives for this repository contain only these public instructions.
 
 ## Install on Android
 
